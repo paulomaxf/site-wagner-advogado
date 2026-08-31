@@ -2,6 +2,10 @@
 
 A premium, framework-free HTML template for a full-service law firm — deep ink navy, aged gold and warm parchment, with serif display type and a classical editorial voice.
 
+## 📸 Screenshot
+
+![Homepage Preview](screenshot.png)
+
 ## Design System
 
 | Token | Value | Usage |
