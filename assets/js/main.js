@@ -11,6 +11,11 @@
   document.querySelectorAll('.reveal').forEach((el) => observer.observe(el))
   const toggle = document.querySelector('.nav-toggle')
   const links = document.querySelector('.nav-links')
+  function closeMenu() {
+    links.classList.remove('open')
+    toggle.classList.remove('open')
+    toggle.setAttribute('aria-expanded', 'false')
+  }
   if (toggle && links) {
     toggle.addEventListener('click', () => {
       const open = !links.classList.contains('open')
@@ -20,7 +25,17 @@
     })
     document.addEventListener('click', (e) => {
       if (!toggle.contains(e.target) && !links.contains(e.target)) {
-        links.classList.remove('open'); toggle.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false')
+        closeMenu()
+      }
+    })
+    // Close menu when clicking a nav link
+    links.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', closeMenu)
+    })
+    // Close menu on escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && links.classList.contains('open')) {
+        closeMenu()
       }
     })
   }
