@@ -8,9 +8,9 @@
 /* ---------- 1. DESIGN TOKENS ---------- */
 :root {
   /* colour */
-  --ink: #0a1628;            /* deep ink navy */
-  --ink-2: #0f2036;          /* raised ink */
-  --ink-3: #16304f;          /* hover ink */
+  --ink: #4A0E17;            /* Vinho/Bordô primary */
+  --ink-2: #5d1420;          /* Vinho/Bordô raised */
+  --ink-3: #731a2b;          /* Vinho/Bordô hover */
   --gold: #c8965a;           /* aged gold */
   --gold-2: #a9793c;         /* burnished gold */
   --gold-soft: #e6c894;      /* pale gold */
@@ -38,8 +38,8 @@
   --slow: 0.7s;
 
   /* elevation */
-  --shadow: 0 1px 0 rgba(10, 22, 40, 0.04), 0 12px 34px rgba(10, 22, 40, 0.10);
-  --shadow-lg: 0 24px 60px rgba(10, 22, 40, 0.18);
+  --shadow: 0 1px 0 rgba(74, 14, 23, 0.04), 0 12px 34px rgba(74, 14, 23, 0.10);
+  --shadow-lg: 0 24px 60px rgba(74, 14, 23, 0.18);
 }
 
 /* ---------- 2. RESET ---------- */
